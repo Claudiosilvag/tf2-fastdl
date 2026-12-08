@@ -18,7 +18,7 @@
 <h2>Para todos</h2>
 <ul>
 <li><b>+15 de vida</b>, <b>+20% de velocidad</b>, <b>+25% de cadencia</b> y <b>munición x1.5</b>.</li>
-<li>Cada baja cura <b>+25</b> (asistencia <b>+15</b>) y reapareces en <b>1 segundo</b>.</li>
+<li>Cada baja cura <b>+50</b> (asistencia <b>+15</b>) y reapareces en <b>1 segundo</b>.</li>
 <li><b>Bunnyhop:</b> mantén saltar. Salta otra vez en el aire para un <b>doble salto</b>.</li>
 </ul>
 <h2>Por clase</h2>
