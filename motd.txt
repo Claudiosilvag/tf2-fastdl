@@ -12,7 +12,7 @@
 <li><b>Activar:</b> abre la consola y escribe <b>bind mouse3 +conc</b> (rueda del ratón).</li>
 <li><b>Saltar:</b> mantén apretada la <b>rueda del ratón</b>. A los 2 segundos explota en tu mano y te lanza hacia donde corres.</li>
 <li><b>Lanzar:</b> aprieta la rueda y suéltala antes de los 2 segundos. Empuja a los enemigos.</li>
-<li>Otra tecla: <b>bind &lt;tecla&gt; +conc</b>. Una cada 8 s.</li>
+<li>Otra tecla: <b>bind &lt;tecla&gt; +conc</b>. Una cada 3 s.</li>
 </ul>
 </div>
 <h2>Para todos</h2>
