@@ -1,0 +1,52 @@
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+body { background:#1b1b1b; color:#eee; font-family:Verdana, Arial, sans-serif; font-size:14px; margin:18px; }
+h1 { color:#FFD700; font-size:24px; margin:0 0 4px 0; }
+h2 { color:#FFD700; font-size:16px; margin:18px 0 6px 0; border-bottom:1px solid #444; padding-bottom:3px; }
+.sub { color:#aaa; margin-bottom:10px; }
+b { color:#7CFC00; }
+ul { margin:4px 0 0 18px; padding:0; }
+li { margin:3px 0; }
+.box { background:#262626; border-left:4px solid #FFD700; padding:8px 12px; margin-top:6px; }
+</style>
+</head>
+<body>
+<h1>TF2 CHILE - ULTRA MOD</h1>
+<div class="sub">Poderes especiales gratis para todas las clases. Escribe <b>!ayuda</b> en el chat para ver esta lista otra vez.</div>
+
+<h2>Granada de concusión</h2>
+<div class="box">
+<ul>
+<li><b>Saltar:</b> mantén apretada la <b>rueda del ratón</b>. A los 2 segundos explota en tu mano y te lanza hacia donde corres.</li>
+<li><b>Lanzar:</b> aprieta la rueda y suéltala antes de los 2 segundos. Empuja a los enemigos.</li>
+<li><b>Otra tecla:</b> en la consola escribe <b>bind &lt;tecla&gt; +conc</b>. Una granada cada 8 segundos.</li>
+</ul>
+</div>
+
+<h2>Para todos</h2>
+<ul>
+<li><b>+15 de vida</b>, <b>+20% de velocidad</b>, <b>+25% de cadencia</b> y <b>munición x1.5</b>.</li>
+<li>Cada baja cura <b>+25</b> (asistencia <b>+15</b>) y reapareces en <b>1 segundo</b>.</li>
+<li><b>Bunnyhop:</b> mantén saltar. Salta otra vez en el aire para un <b>doble salto</b>.</li>
+</ul>
+
+<h2>Por clase</h2>
+<ul>
+<li><b>Scout:</b> Bonk dura 12 s y recarga rápido, 3 Mad Milk, 3 pelotas con el Sandman.</li>
+<li><b>Soldier / Demoman:</b> 6 cohetes y 6 granadas por cargador; rocket jump y sticky jump 50% más altos.</li>
+<li><b>Pyro:</b> salta y dispara el lanzallamas para <b>volar</b>; bengalas el doble de rápido; airblast mirando abajo te impulsa.</li>
+<li><b>Heavy:</b> el Sandvich recarga 4 veces más rápido.</li>
+<li><b>Engineer:</b> 3 sentries, 3 dispensers y 3 pares de teleporters; 600 de metal; teleporters con 2000 de vida.</li>
+<li><b>Medic:</b> Über carga 50% más rápido, dura 4 s más y empiezas con 10%.</li>
+<li><b>Sniper:</b> el rifle carga 5 veces más rápido; 3 Jarate.</li>
+<li><b>Spy:</b> reloj x5, Dead Ringer x3; con Cloak and Dagger te curas 10 de vida por segundo invisible.</li>
+</ul>
+
+<h2>Comandos</h2>
+<ul>
+<li><b>!ayuda</b> todas las ventajas · <b>!conc</b> cómo usar la granada · <b>!premium_buildings</b> vida y nivel de tus construcciones.</li>
+</ul>
+</body>
+</html>
