@@ -5,7 +5,7 @@
 </head>
 <body>
 <h1>TF2 CHILE - ULTRA MOD</h1>
-<div>Poderes especiales gratis para todas las clases. Escribe <b>!ayuda</b> para ver esta lista y <b>!conc</b> para la granada.</div>
+<div>Escribe <b>!ayuda</b> para ver esta lista y <b>!conc</b> para la granada.</div>
 <h2>Granada de concusión</h2>
 <div>
 <ul>
@@ -27,7 +27,7 @@
 <li><b>Soldier / Demoman:</b> 6 cohetes y 6 granadas por cargador; rocket jump y sticky jump 50% más altos.</li>
 <li><b>Pyro:</b> salta y dispara el lanzallamas para <b>volar</b>; bengalas el doble de rápido; airblast mirando abajo te impulsa.</li>
 <li><b>Heavy:</b> el Sandvich recarga 4 veces más rápido.</li>
-<li><b>Engineer:</b> 3 sentries, 3 dispensers y 3 pares de teleporters; 600 de metal; teleporters con 2000 de vida.</li>
+<li><b>Engineer:</b> 3 sentries, 3 dispensers y 3 teleporters (máx. <b>6 construcciones</b> en total); 600 de metal; teleporters de 2000 de vida y sin espera.</li>
 <li><b>Medic:</b> Über carga 50% más rápido, dura 4 s más y empiezas con 10%.</li>
 <li><b>Sniper:</b> el rifle carga 5 veces más rápido; 3 Jarate.</li>
 <li><b>Spy:</b> reloj x5, Dead Ringer x3; con Cloak and Dagger te curas 10 de vida por segundo invisible.</li>
